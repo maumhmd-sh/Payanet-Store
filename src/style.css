@@ -1,0 +1,87 @@
+:root {
+  --bg-main: #0b1220;          /* dark blue */
+  --bg-alt: #0f172a;           /* navy */
+  --bg-soft: #111827;          /* blue-grey */
+  --bg-light: #f1f5f9;         /* light section */
+
+  --card-dark: #132042;
+  --card-light: #ffffff;
+
+  --primary: #3b82f6;
+  --secondary: #38bdf8;
+
+  --text-main: #e5e7eb;
+  --text-muted: #94a3b8;
+  --text-dark: #0f172a;
+}
+
+.bg-dark {
+  background: var(--bg-main);
+}
+
+.bg-alt {
+  background: var(--bg-alt);
+}
+
+.bg-soft {
+  background: var(--bg-soft);
+}
+
+.bg-light {
+  background: var(--bg-light);
+  color: var(--text-dark);
+}
+
+.bg-light h2,
+.bg-light h3 {
+  color: var(--text-dark);
+}
+
+.bg-light p {
+  color: #475569;
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: 'Inter', system-ui, sans-serif;
+  background: var(--bg-main);
+  color: var(--text-main);
+}
+
+section {
+  padding: 120px 8%;
+}
+
+h1, h2, h3 {
+  color: white;
+}
+
+p {
+  color: var(--text-muted);
+  line-height: 1.7;
+}
+
+.btn {
+  background: linear-gradient(135deg, var(--primary), var(--secondary));
+  color: white;
+  padding: 14px 28px;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.card {
+  background: var(--card-bg);
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 20px 50px rgba(0,0,0,.4);
+}
